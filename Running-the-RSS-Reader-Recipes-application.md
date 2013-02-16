@@ -4,7 +4,7 @@ Running the RSS Reader Recipes application is a 3 step process. Run each of thes
 
 Please follow the instruction [here](https://github.com/Netflix/eureka/wiki/Building-Eureka-Client-and-Server) to first build and deploy Eureka.
 
-At the end of this step, http://localhost/eureka should be up and showing the registered sample client.
+At the end of this step, [http://localhost/eureka](http://localhost/eureka) should be up and showing the registered sample client.
 
 ## Run Middle Tier Service
 
