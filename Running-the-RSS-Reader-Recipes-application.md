@@ -2,9 +2,7 @@ Running the RSS Reader Recipes application is a 3 step process. Run each of thes
 
 ## Run Eureka 
 
-Please follow the instruction [here](https://github.com/Netflix/eureka/wiki/Building-Eureka-Client-and-Server) to first build and deploy Eureka.
-
-At the end of this step, [http://localhost/eureka](http://localhost/eureka) should be up and showing the registered sample client.
+Please follow the instruction [here](https://github.com/Netflix/eureka/wiki/Building-Eureka-Client-and-Server) to first build and deploy Eureka. At the end of this step, [http://localhost/eureka](http://localhost/eureka) should be up and showing the registered sample client.
 
 ## Run Middle Tier Service
 
@@ -30,6 +28,11 @@ export APP_ENV=dev
 Run the following command from the home directory of the RSS Recipes app:
 <pre><code>
 java -jar rss-edge/build/libs/rss-edge-0.1.0-SNAPSHOT.jar
+</code></pre>
+
+TODO for now, will fix this soon. Run the following command from the home directory of the RSS Recipes app:
+<pre><code>
+cp -R rss-edge/webapp .
 </code></pre>
 
 You are all set to get to play with the [RSS Reader Page](http://localhost:9090/jsp/rss.jsp).
