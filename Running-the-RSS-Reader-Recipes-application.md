@@ -27,7 +27,7 @@ export APP_ENV=dev
 
 Run the following command from the home directory of the RSS Recipes app:
 <pre><code>
-java -jar rss-edge/build/libs/rss-edge-0.1.0-SNAPSHOT.jar
+java -jar rss-edge/build/libs/rss-edge-*.jar
 </code></pre>
 
 TODO for now, will fix this soon. Run the following command from the home directory of the RSS Recipes app:
