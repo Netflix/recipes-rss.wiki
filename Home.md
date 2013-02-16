@@ -1,4 +1,4 @@
 * [[Building RSS Middle Tier and Edge]]
-* [[Configuration]]
+* [[Configurations]]
 * [[Cassandra Data Model]]
 * [[Running the RSS Reader Recipes application]]
