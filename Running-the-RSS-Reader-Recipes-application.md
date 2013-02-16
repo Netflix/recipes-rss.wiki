@@ -18,6 +18,8 @@ Run the following command from the home directory of the RSS Recipes app:
 java -jar rss-middletier/build/libs/rss-middletier-*.jar
 </code></pre>
 
+At the end of this step, [http://localhost/eureka](http://localhost/eureka) should be showing the registered Middle tier client as well.
+
 ## Run Edge Service
 
 Set the APP environment:
@@ -25,8 +27,9 @@ Set the APP environment:
 export APP_ENV=dev
 </code></pre>
 
-
 Run the following command from the home directory of the RSS Recipes app:
 <pre><code>
 java -jar rss-edge/build/libs/rss-edge-0.1.0-SNAPSHOT.jar
 </code></pre>
+
+You are all set to get to play with the [RSS Reader Page](http://localhost:9090/jsp/rss.jsp).
