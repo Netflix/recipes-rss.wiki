@@ -8,10 +8,25 @@ At the end of this step, http://localhost/eureka should be up and showing the re
 
 ## Run Middle Tier Service
 
+Set the APP environment:
+<pre><code>
+export APP_ENV=dev
+</code></pre>
+
 Run the following command from the home directory of the RSS Recipes app:
+<pre><code>
 java -jar rss-middletier/build/libs/rss-middletier-*.jar
+</code></pre>
 
 ## Run Edge Service
 
+Set the APP environment:
+<pre><code>
+export APP_ENV=dev
+</code></pre>
+
+
 Run the following command from the home directory of the RSS Recipes app:
+<pre><code>
 java -jar rss-edge/build/libs/rss-edge-0.1.0-SNAPSHOT.jar
+</code></pre>
