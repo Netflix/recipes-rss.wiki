@@ -2,7 +2,7 @@ Running the RSS Reader Recipes application is a 3 step process. Run each of thes
 
 ## Run Eureka 
 
-Please follow the instruction [here](https://github.com/Netflix/eureka/wiki/Building-Eureka-Client-and-Server) to first build and deploy Eureka. **Note:** Make sure your tomcat listens on Port 80 as Eureka is configured to be run on Port 80. At the end of this step, [http://localhost/eureka](http://localhost/eureka) should be up and showing the registered sample client.
+Please follow the instruction [here](https://github.com/Netflix/eureka/wiki/Building-Eureka-Client-and-Server) to first build and deploy Eureka. **Note:** Make sure your tomcat listens on Port 80 as Eureka is configured to be run on Port 80. At the end of this step, [http://localhost/eureka](http://localhost/eureka) should be up and showing the registered sample client. You might have to wait for a few minutes to get the eureka server running.
 
 ## Run Middle Tier Service
 
@@ -16,7 +16,7 @@ Run the following command from the home directory of the RSS Recipes app:
 java -jar rss-middletier/build/libs/rss-middletier-*.jar
 </code></pre>
 
-At the end of this step, [http://localhost/eureka](http://localhost/eureka) should be showing the registered Middle tier client as well.
+At the end of this step, [http://localhost/eureka](http://localhost/eureka) should be showing the registered Middle tier client as well. You might have to wait for a minute to get the Middle tier registered.
 
 ## Run Edge Service
 
