@@ -20,6 +20,6 @@
     ./gradlew clean build
     </pre></code> 
 
-* You can find the following executable jars
+* After a successful build, you can find the following executable jars
      * RSS Middle Tier (./rss-core/build/libs/rss-core-*.jar )
      * RSS Edge (./rss-edge/build/libs/rss-edge-*.jar )
