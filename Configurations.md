@@ -1,4 +1,4 @@
-## Choosing Cassandra or InMemory persistence
+## Choosing Cassandra or InMemory persistence ([middletier*.properties](https://github.com/Netflix/recipes-rss/blob/master/rss-middletier/src/main/resources/middletier.properties))
 
 User subscriptions can either be persisted in Cassandra or an InMemory HashMap. The default option is to persist in InMemory. Overwrite the following configuration to choose Cassandra as the store. Also, update the Cassandra configurations, which are shown below.
 
