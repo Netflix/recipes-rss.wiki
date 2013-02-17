@@ -7,7 +7,7 @@
 
 * Install the latest [git](http://git-scm.com/book/en/Getting-Started-Installing-Git) and [gradle](http://gradle.org/installation) packages.
 
-*  Get the Eureka source from github
+*  Get the RSS Recipes source from github
    <pre><code> 
     git init
     git remote add --track master origin git@github.com:Netflix/recipes-rss.git
