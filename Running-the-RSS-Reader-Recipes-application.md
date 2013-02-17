@@ -13,7 +13,7 @@ export APP_ENV=dev
 
 Run the following command from the home directory of the RSS Recipes app:
 <pre><code>
-java -jar rss-middletier/build/libs/rss-middletier-*.jar
+java -jar rss-middletier/build/libs/rss-middletier-*SNAPSHOT.jar
 </code></pre>
 
 At the end of this step, [http://localhost/eureka](http://localhost/eureka) should be showing the registered Middle tier client as well. You might have to wait for a minute to get the Middle tier registered.
@@ -27,7 +27,7 @@ export APP_ENV=dev
 
 Run the following command from the home directory of the RSS Recipes app:
 <pre><code>
-java -jar rss-edge/build/libs/rss-edge-*.jar
+java -jar rss-edge/build/libs/rss-edge-*SNAPSHOT.jar
 </code></pre>
 
 TODO for now, will fix this soon. Run the following command from the home directory of the RSS Recipes app:
