@@ -2,7 +2,7 @@ Running the RSS Reader Recipes application is a 3 step process. Run each of thes
 
 ## Run Eureka 
 
-Please follow the instruction [here](https://github.com/Netflix/eureka/wiki/Building-Eureka-Client-and-Server) to first build and deploy Eureka. **Note:** Make sure your tomcat listens on port 80 (in server.xml) as Eureka is configured to be run on port 80. You will need to start tomcat as sudo for running on port 80. At the end of this step, [http://localhost/eureka](http://localhost/eureka) should be up and showing the registered sample client. You might have to wait for a few minutes to get the eureka server running.
+Please follow the instruction [here](https://github.com/Netflix/eureka/wiki/Building-Eureka-Client-and-Server) to first build and deploy Eureka. **Note:** Make sure your tomcat listens on port 80 (in server.xml) as Eureka server is configured to run on port 80. You will need to start tomcat as sudo for running on port 80. At the end of this step, [http://localhost/eureka](http://localhost/eureka) should be up and showing the registered sample client. You might have to wait for a few minutes to get the eureka server running.
 
 ## Run Middle Tier Service
 
