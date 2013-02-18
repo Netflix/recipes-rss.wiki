@@ -38,9 +38,4 @@ Run the following command from the home directory of the RSS Recipes app:
 java -jar rss-edge/build/libs/rss-edge-*SNAPSHOT.jar
 </code></pre>
 
-TODO for now, will fix this soon. Run the following command from the home directory of the RSS Recipes app:
-<pre><code>
-cp -R rss-edge/webapp .
-</code></pre>
-
 You are all set to get to play with the [RSS Reader Page](http://localhost:9090/jsp/rss.jsp).
