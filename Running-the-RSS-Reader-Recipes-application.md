@@ -38,4 +38,5 @@ Run the following command from the home directory of the RSS Recipes app:
 java -jar rss-edge/build/libs/rss-edge-*SNAPSHOT.jar
 </code></pre>
 
-You are all set to get to play with the [RSS Reader Page](http://localhost:9090/jsp/rss.jsp).
+
+You are all set to play with the [RSS Reader Page](http://localhost:9090/jsp/rss.jsp).
