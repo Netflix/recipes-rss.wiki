@@ -39,7 +39,7 @@ java -jar rss-edge/build/libs/rss-edge-*SNAPSHOT.jar
 </code></pre>
 
 
-You are all set to play with the [RSS Reader Page](http://localhost:9090/jsp/rss.jsp). Here are sample RSS feeds that you can add to the Reader:
+You are all set to play with the [RSS Reader Page](http://localhost:9090/jsp/rss.jsp). Here are a few RSS feeds that you can add to the Reader:
 
 * http://rss.msnbc.msn.com/id/3032091/device/rss/rss.xml
 * http://feeds.washingtonpost.com/rss/politics
