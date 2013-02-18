@@ -1,4 +1,4 @@
-Running the RSS Reader Recipes application is a 3 step process. Run each of these steps sequentially. Each of these components can either be deployed in multiple machines or in a single machine. The default configurations make all these components run in a single machine.
+Running the RSS Reader Recipes application is a 3 step process. Run each of these steps sequentially. Each of these components can either be deployed in multiple machines or in a single machine. **The default configurations make all these components run in a single machine.**
 
 ## Run Eureka 
 
