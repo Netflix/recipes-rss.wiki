@@ -3,7 +3,7 @@
 User subscriptions can either be persisted in Cassandra or InMemory HashMap. The default option is to persist in InMemory. Overwrite the following configuration to choose Cassandra as the persistent store. Also, update the Cassandra configurations, which are shown below to fit your needs. Rebuild the Middle Tier Service after this config change.
 
 <pre><code>
-rss.store=cassandra // Default is rss.store=inmemory
+rss.store=cassandra (Default is rss.store=inmemory)
 </code></pre>
 
 ## Cassandra Configuration ([middletier*.properties](https://github.com/Netflix/recipes-rss/blob/master/rss-middletier/src/main/resources/middletier.properties))
