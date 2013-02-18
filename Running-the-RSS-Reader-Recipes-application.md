@@ -14,7 +14,7 @@ Start your tomcat server. At the end of this step, [http://localhost/eureka](htt
 
 ## Run Middle Tier Service
 
-Set the APP environment:
+By now, you should have successfully [built](https://github.com/Netflix/recipes-rss/wiki/Building-RSS-Middle-Tier-and-Edge) the RSS Reader application. Set the APP environment:
 <pre><code>
 export APP_ENV=dev
 </code></pre>
