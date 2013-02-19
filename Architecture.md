@@ -1,1 +1,1 @@
-Coming Soon ..
+![Recipes RSS Architecture](https://raw.github.com/Netflix/recipes-rss/master/images/Recipes_RSS.png?login=pprasanna&token=66ea69f2b345e392b77f902ff25fd42d)
