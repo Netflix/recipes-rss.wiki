@@ -3,3 +3,4 @@
 * [[Cassandra Data Model]]
 * [[Running the RSS Reader Recipes application]]
 * [[Architecture]]
+* [[Hystrix Metrics]]
