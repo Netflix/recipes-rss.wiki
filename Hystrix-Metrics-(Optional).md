@@ -1,3 +1,3 @@
-RSS Edge service uses Hystrix to communicate with RSS Middle tier service. Install the [Hystrix dashboard](https://github.com/Netflix/Hystrix/tree/master/hystrix-dashboard) to display the latency, success and failure metrics for the Edge service calls. 
+If you would like to view the latency, success and failure metrics for the Edge service calls to Middle tier service, install the [Hystrix dashboard](https://github.com/Netflix/Hystrix/tree/master/hystrix-dashboard).
 
-After a successful build, http://localhost:7979/hystrix-dashboard
+After a successful build, go to http://localhost:7979/hystrix-dashboard and enter http://localhost:9090/hystrix.stream to see the Hystrix metrics show up in the dashboard. You will have to send a few transactions from the Edge service to have the Hystrix metrics loaded.
