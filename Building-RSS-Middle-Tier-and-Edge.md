@@ -9,14 +9,13 @@
 
 *  Get the RSS Recipes source from github
    <pre><code> 
-    git init
-    git remote add --track master origin git@github.com:Netflix/recipes-rss.git
-    git pull
+    git clone https://github.com/Netflix/recipes-rss.git
    </pre></code> 
 
 * Now, build the RSS Middle tier and Edge by executing the following in the directory where you pulled your sources.
 
     <pre><code> 
+    cd recipes-rss
     ./gradlew clean build
     </pre></code> 
 
