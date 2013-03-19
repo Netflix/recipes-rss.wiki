@@ -8,16 +8,17 @@
 * Install the latest [git](http://git-scm.com/book/en/Getting-Started-Installing-Git) and [gradle](http://gradle.org/installation) packages.
 
 *  Get the RSS Recipes source from github
-   <pre><code> 
+
+    ```sh
     git clone https://github.com/Netflix/recipes-rss.git
-   </pre></code> 
+    ```
 
 * Now, build the RSS Middle tier and Edge by executing the following in the directory where you pulled your sources.
 
-    <pre><code> 
+    ```sh
     cd recipes-rss
     ./gradlew clean build
-    </pre></code> 
+    ```
 
 * After a successful build, you can find the following executable jars
      * RSS Middle Tier (./rss-core/build/libs/rss-core-*.jar )
