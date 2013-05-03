@@ -1,6 +1,6 @@
 ## Flux Capacitor
-This work was initially inspired by Chris Fregly's [Flux Capacitor](https://github.com/cfregly/fluxcapacitor) project.
+This work was initially inspired by - and forked from - Chris Fregly's [Flux Capacitor](https://github.com/cfregly/fluxcapacitor) project.
 
-Additional features include ZooKeeper-based dynamic configuration and Graphite-based metrics collector. 
+Additional features of FluxCapacitor include ZooKeeper-based dynamic configuration and Graphite-based metrics collection. 
 
-Contributors and committers are always welcome!
+Contributors and committers for FluxCapacitor are always welcome!
