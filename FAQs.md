@@ -87,6 +87,7 @@ project(':rss-middletier') {
 </web-app>
 ```
 
+* Update "eureka.port" to the appopriate Tomcat port where middletier will run, in rss-middletier/src/main/resources/middletier.properties
 * Build middletier
 * Copy rss-middletier/build/libs/rss-middletier-*.war into Tomcat webapps directory
 * Export environmental variables to Catalina 
