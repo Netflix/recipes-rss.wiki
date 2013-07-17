@@ -5,3 +5,4 @@
 * [[Architecture]]
 * [[Hystrix Metrics (Optional)]]
 * [[Additional Examples]]
+* [[FAQs]]
